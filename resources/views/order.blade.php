@@ -5,12 +5,12 @@
 @section('content')
 <main class="narrow">
     <h1>Thanks, {{ $order->customer_name }}!</h1>
-    <p>Your order <strong>{{ $order->number }}</strong> was placed {{ $order->created_at->timezone(config('restaurant.timezone'))->format('M j, Y g:i A T') }} (Fort Worth time).</p>
+    <p>Your order <strong>{{ $order->number }}</strong> was placed {{ $order->created_at->timezone(config('restaurant.timezone'))->format('M j, Y g:i A T') }} ({{ config('restaurant.city') }} time).</p>
     <p>
         @if ($order->mode === 'delivery')
             Delivery to {{ $order->address }} in about {{ config('restaurant.estimates.delivery') }}.
         @else
-            Ready for pickup in about {{ config('restaurant.estimates.pickup') }} at {{ config('restaurant.address_line1') }}, {{ config('restaurant.address_line2') }}.
+            Ready for pickup in about {{ config('restaurant.estimates.pickup') }} at {{ config('restaurant.address_full') }}.
         @endif
     </p>
 
@@ -27,7 +27,7 @@
         <div class="grand"><dt>Total</dt><dd>{{ $order->money('total') }}</dd></div>
     </dl>
     <p class="pay-note">{{ config('restaurant.payment_note') }}</p>
-    <p>Questions? Call <a href="tel:{{ preg_replace('/\D/', '', config('restaurant.phone')) }}">{{ config('restaurant.phone') }}</a>.</p>
+    <p>Questions? Call <a href="{{ config('restaurant.phone_href') }}">{{ config('restaurant.phone') }}</a>.</p>
     <p><a class="btn" href="{{ route('home') }}">Back to menu</a></p>
 </main>
 @endsection

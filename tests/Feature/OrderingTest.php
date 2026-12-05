@@ -31,7 +31,8 @@ class OrderingTest extends TestCase
             ->assertOk()
             ->assertSee('Meat Lover&#039;s Pizza', false)
             ->assertSee('Open now')
-            ->assertSee('8540 S Hulen St');
+            ->assertSee(config('restaurant.street'))
+            ->assertSee(config('restaurant.phone'));
     }
 
     public function test_cart_totals_apply_discount_and_tax(): void

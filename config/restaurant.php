@@ -1,12 +1,28 @@
 <?php
 
+$name = env('RESTAURANT_NAME', "Joe's Pizza, Pasta & Subs");
+$street = env('RESTAURANT_STREET', '8540 S Hulen St');
+$city = env('RESTAURANT_CITY', 'Fort Worth');
+$state = env('RESTAURANT_STATE', 'TX');
+$zip = env('RESTAURANT_ZIP', '76123');
+$phone = env('RESTAURANT_PHONE', '(817) 533-8945');
+
 return [
-    'name' => env('RESTAURANT_NAME', "Joe's Pizza, Pasta & Subs"),
-    'tagline' => 'Pizza, pasta, subs and Italian entrees in Fort Worth',
-    'phone' => env('RESTAURANT_PHONE', '(817) 533-8945'),
-    'address_line1' => '8540 S Hulen St',
-    'address_line2' => 'Fort Worth, TX 76123',
-    'maps_url' => 'https://www.google.com/maps/dir/?api=1&destination=' . urlencode('8540 S Hulen St, Fort Worth, TX 76123'),
+    'name' => $name,
+    'tagline' => "Pizza, pasta, subs and Italian entrees in {$city}",
+
+    // Contact details: change them here or in .env. Every page reads them from this file.
+    'street' => $street,
+    'city' => $city,
+    'state' => $state,
+    'zip' => $zip,
+    'address_line1' => $street,
+    'address_line2' => "{$city}, {$state} {$zip}",
+    'address_full' => "{$street}, {$city}, {$state} {$zip}",
+    'phone' => $phone,
+    'phone_href' => 'tel:' . preg_replace('/\D/', '', $phone),
+    'email' => env('RESTAURANT_EMAIL'),
+    'maps_url' => 'https://www.google.com/maps/dir/?api=1&destination=' . urlencode("{$street}, {$city}, {$state} {$zip}"),
 
     // Hours are evaluated in this timezone, independent of config('app.timezone').
     'timezone' => env('RESTAURANT_TIMEZONE', 'America/Chicago'),

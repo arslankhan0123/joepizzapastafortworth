@@ -13,7 +13,7 @@
         <p class="status {{ $isOpen ? 'open' : 'closed' }}">{{ $isOpen ? 'Open now' : 'Closed now' }} &middot; {{ $todayHours }} {{ $now->format('T') }}</p>
         <h1>{{ config('restaurant.name') }}</h1>
         <p class="hero-sub">{{ config('restaurant.tagline') }}</p>
-        <p class="fw-time">Fort Worth time: <strong id="fw-clock">{{ $now->format('g:i A T') }}</strong></p>
+        <p class="fw-time">{{ config('restaurant.city') }} time: <strong id="fw-clock">{{ $now->format('g:i A T') }}</strong></p>
         <div class="hero-actions">
             <a class="btn btn-light" href="#menu">View Menu</a>
             <button class="btn btn-primary" type="button" id="start-order">Start Order</button>
@@ -100,14 +100,17 @@
     <div class="foot-grid">
         <div id="about">
             <h2>{{ config('restaurant.name') }}</h2>
-            <p>{{ config('restaurant.name') }} serves pizza, pasta, hot and cold subs, calzones, salads and Italian entrees to Fort Worth. Order online for delivery or pickup and take 5% off every online order.</p>
+            <p>{{ config('restaurant.name') }} serves pizza, pasta, hot and cold subs, calzones, salads and Italian entrees to {{ config('restaurant.city') }}. Order online for delivery or pickup and take 5% off every online order.</p>
             <p>Lunch entrees are served from 11:00 AM to 3:00 PM Central Time, and Joe's Lunch Specials run Monday through Friday.</p>
             <p>{{ config('restaurant.payment_note') }}</p>
         </div>
         <div>
             <h3>Contact</h3>
-            <p class="big"><a href="tel:{{ preg_replace('/\D/', '', config('restaurant.phone')) }}">{{ config('restaurant.phone') }}</a></p>
+            <p class="big"><a href="{{ config('restaurant.phone_href') }}">{{ config('restaurant.phone') }}</a></p>
             <p class="big">{{ config('restaurant.address_line1') }}<br>{{ config('restaurant.address_line2') }}</p>
+            @if (config('restaurant.email'))
+                <p><a href="mailto:{{ config('restaurant.email') }}">{{ config('restaurant.email') }}</a></p>
+            @endif
             <p><a href="{{ config('restaurant.maps_url') }}" target="_blank" rel="noopener">Get Directions</a></p>
         </div>
         <div id="hours">
