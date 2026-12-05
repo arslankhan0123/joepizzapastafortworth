@@ -1,0 +1,152 @@
+# House Favorites | These are the shop recommendations for a great meal experience. | | favorites
+Cheese Pizza | 10.50 | Neapolitan thin crust.
+Veggie Pizza | 13.95 | Onions, green peppers, mushrooms, black olives, tomatoes.
+Greek Salad | 9.75 | Large tossed salad with feta cheese.
+Fettuccine Alfredo With Shrimp | 14.95 |
+Chicken Parmigiana | 14.95 | Breaded chicken & homemade pasta tossed in marinara sauce & covered with cheese.
+# Pizza | |
+Cheese Pizza | 10.50 | Neapolitan thin crust.
+Meat Lover's Pizza | 13.95 | Sausage, pepperoni, hamburger, Canadian bacon.
+Veggie Pizza | 13.95 | Onions, green peppers, mushrooms, black olives, tomatoes.
+Special Pizza | 15.95 | Sausage, pepperoni, mushrooms, onions, peppers, Canadian bacon, olives.
+Grecian Pizza | 14.95 | Mushrooms, peppers, onions, tomatoes, feta cheese, olives.
+Albanian Pizza | 15.95 | Artichokes, sun dried tomatoes, spinach, roasted pepper.
+Margarita Pizza | 13.95 | Fresh tomatoes, fresh basil, fresh garlic.
+Hawaiian Pizza | 13.95 | Ham & pineapple.
+Chicken Florentine Pizza | 15.95 | Chicken, ricotta, spinach.
+Delight White Pizza | 13.95 | Fresh tomatoes, pepperoncini, feta cheese, olive oil.
+White Pizza | 13.95 | Ricotta, fresh garlic, mozzarella cheese.
+Alfredo Pizza | 13.95 |
+Brooklyn White Pizza | 13.95 | Spinach, tomatoes, ricotta, mozzarella.
+Mediterranean Pizza | 15.95 | Spinach, tomatoes, feta cheese, onions & garlic.
+# Pizza By The Slice | |
+Cheese Pizza Slice | 3.75 |
+# Appetizers | |
+Garlic Bread | 3.75 |
+Garlic Bread With Cheese | 4.75 |
+Fried Mozzarella Cheese | 6.99 |
+Sauteed Artichokes | 8.95 |
+Fried Mushrooms | 7.50 |
+Mussels Fra Diavolo | 8.99 | Spicy.
+Fried Calamari | 10.95 |
+Buffalo Wings | 12.99 |
+# Soups | |
+Pasta Fagioli Soup | 4.99 | Pasta, beans, veggies.
+# Salads | |
+Tossed Salad | 4.75 | Lettuce, tomatoes, cucumbers, peppers & olives.
+Greek Salad | 9.75 | Large tossed salad with feta cheese.
+Grilled Chicken Salad | 10.25 |
+Cajun Chicken Salad | 10.25 | Spicy grilled chicken.
+Special Salad | 10.25 | Tossed salad mixed with feta cheese, turkey, roasted peppers, mushrooms with house vinaigrette dressing.
+Antipasto Salad | 10.75 | Rolled ham, salami, turkey & provolone cheese.
+Caesar Salad | 6.95 | Crispy romaine with croutons, sliced tomatoes, olives, mixed with creamy Caesar dressing.
+Caesar Salad With Chicken | 10.50 | Crispy romaine with chicken, sliced tomatoes, olives, mixed with creamy Caesar dressing.
+# Side Orders | |
+Meatballs | 4.95 |
+Sausage | 4.95 |
+Veggies | 4.95 |
+Alfredo Sauce | 4.95 |
+French Fries | 4.95 |
+Chicken | 4.95 |
+# Calzones & Strombolis | |
+Calzone | 9.50 | Ricotta, mozzarella, spinach, side of marinara or choice of ingredients.
+Stromboli | 9.95 | Sausage, pepperoni, bacon, hamburger with a side of marinara.
+Chicken Roll | 10.95 | Chicken, sauce & cheese.
+# Hot Subs | Served with sauce & cheese. |
+Meatball Parmigiana Sub | 10.50 |
+Sausage Parmigiana Sub | 10.50 |
+Eggplant Parmigiana Sub | 10.50 |
+Chicken Parmigiana Sub | 10.50 |
+Philadelphia Cheese Steak Sub | 10.50 | With mushrooms, onions, peppers, no sauce.
+Chicken Cheese Steak Sub | 10.50 | With mushrooms, onions & peppers.
+# Cold Subs | Served with lettuce, tomato & dressing. |
+Ham & Provolone Sub | 9.95 |
+Salami Provolone Sub | 9.95 |
+Turkey & Provolone Sub | 9.95 |
+Capicola Provolone Sub | 9.95 |
+Grilled Chicken Breast Sub | 9.95 |
+Cajun Chicken Breast Sub | 9.95 | With roasted peppers, feta cheese, lettuce, tomatoes.
+Super Sub | 10.75 | Ham, salami, capicola, provolone.
+# Pasta | Wheat pasta is available. All pastas served with bread. |
+Meat Lasagna | 11.95 |
+Spinach Lasagna | 10.95 |
+Cheese Manicotti | 10.50 |
+Cannelloni | 11.50 | Meat, cheese & spinach.
+Cheese Stuffed Shells | 10.50 |
+Baked Ziti | 10.50 |
+Baked Ziti With Eggplant | 10.50 |
+Cheese Ravioli | 10.50 |
+Pasta With Tomato Sauce | 9.50 |
+Pasta With Meatballs | 10.50 |
+Pasta With Sausage | 10.50 |
+Pasta With Mushrooms | 10.50 |
+Pasta With Meat Sauce | 10.50 |
+Pasta With Broccoli, Garlic & Olive Oil | 10.95 |
+Combo Dish | 14.95 | Lasagna, manicotti, cannelloni, shells, ziti, eggplant, ravioli.
+Fettuccine Alfredo | 11.95 |
+Tortellini Alfredo | 11.95 |
+Tortellini Alfredo With Chicken | 13.95 |
+Tortellini Alfredo With Mushrooms | 13.95 |
+Tortellini Alfredo With Shrimp | 14.95 |
+Tortellini Alfredo With Crab Meat | 14.95 |
+Fettuccine Alfredo With Chicken | 13.95 |
+Fettuccine Alfredo With Mushrooms | 13.95 |
+Fettuccine Alfredo With Shrimp | 14.95 |
+Fettuccine Alfredo With Crabmeat | 14.95 |
+Puttanesca Pasta | 12.95 | Sun-dried tomatoes, anchovies, garlic, olive oil, capers, in lite marinara sauce.
+Primavera Pasta | 13.95 | Assorted fresh veggies & herbs in red cream or olive oil with cream sauce.
+Fettuccine Carbonara | 14.95 | Ham, onions & cream sauce.
+Tour Of Italy | 15.95 | Lasagna, chicken, eggplant, side of fettuccine alfredo.
+# Chicken | All entrees served with bread, salad & pasta. |
+Chicken Parmigiana | 14.95 | Breaded chicken & homemade pasta tossed in marinara sauce & covered with cheese.
+Chicken Cacciatore | 14.95 | Diced chicken with mushrooms, onions, peppers, black olives & garlic in a lite marinara.
+Chicken Franciase | 14.95 | Egg battered chicken breast sauteed in lemon white wine sauce.
+Chicken Piccata | 14.95 | Pan seared chicken breast with capers in lemon white wine sauce.
+Chicken Marsala | 14.95 | Sauteed chicken breast with mushrooms in marsala brown sauce.
+Chicken Florentine | 14.95 | Egg battered chicken topped with spinach & provolone cheese in a lemon sauce.
+Chicken Saltimboca | 14.95 | Pan seared chicken with ham & provolone in brandy cream sauce.
+Chicken Carciofini | 14.95 | Pan seared chicken with spinach, roasted peppers, artichokes, sun-dried tomatoes in white wine sauce.
+Chicken Montefiore | 14.95 | Pan seared chicken breast with sun-dried tomatoes, broccoli & carrots in lemon wine sauce.
+Chicken Arabiata | 14.95 | Pan-seared chicken in a pink sauce.
+# Eggplant Entrees | All entrees served with bread, salad & pasta. |
+Eggplant Parmigiana | 14.95 | Breaded eggplant topped with mozzarella cheese & tomato sauce served with pasta.
+# Seafood Entrees | All entrees served with bread, salad & pasta. |
+Linguini Clam Sauce | 14.95 | Choice of white or red sauce.
+Shrimp Scampi | 15.95 | Garlic white wine sauce over pasta.
+Shrimp & Chicken Fried Diablo | 17.95 |
+Seafood Special | 18.95 | Mussels, clams, calamari, crabmeat, shrimp choice of garlic, olive oil or red sauce.
+# Kids Menu | |
+Kid's Chicken Fingers With French Fries | 6.95 |
+Kid's Lasagna | 6.95 |
+Kid's Manicotti | 6.95 |
+Kid's Ravioli | 6.95 |
+Kid's Spaghetti | 6.95 |
+Kid's Fettuccine Alfredo | 7.95 |
+# Desserts | |
+Cheesecake | 5.95 |
+Amaretto Cheese Cake | 5.95 |
+Black Forest Cake | 5.95 |
+Carrot Cake | 5.95 |
+Tiramisu | 6.95 |
+# Drinks | |
+Soda | 2.95 |
+Lemonade | 2.95 |
+Iced Tea | 2.95 |
+# Lunch Entrees | Available from 11:00 AM - 3:00 PM. All entrees served with bread, salad & pasta. | lunch
+Chicken Parmigiana Lunch | 9.95 |
+Chicken Cacciatore Lunch | 9.95 | Diced chicken with mushrooms, onions, peppers, black olives & garlic in a lite marinara.
+Chicken Franciase Lunch | 9.95 | Egg battered chicken breast sauteed in lemon white wine sauce.
+Chicken Piccata Lunch | 9.95 | Pan seared chicken breast with capers in lemon white wine sauce.
+Chicken Marsala Lunch | 9.95 | Sauteed chicken breast with mushrooms in marsala brown sauce.
+Chicken Florentine Lunch | 9.95 | Egg battered chicken topped with spinach & provolone cheese in a lemon sauce.
+Chicken Saltimboca Lunch | 9.95 | Pan seared chicken with ham & provolone in brandy cream sauce.
+Chicken Carciofini Lunch | 9.95 | Pan seared chicken with spinach, roasted peppers, artichokes, sun-dried tomatoes in white wine sauce.
+Chicken Montefiore Lunch | 9.95 | Pan seared chicken breast with sun-dried tomatoes, broccoli & carrots in lemon wine sauce.
+Chicken Arabiata Lunch | 9.95 | Pan-seared chicken in a pink sauce.
+Eggplant Parmigiana Lunch | 9.95 | Breaded eggplant topped with mozzarella cheese & tomato sauce served with pasta.
+# Joe's Lunch Specials | Only available Monday to Friday, 11:00 AM - 3:00 PM. | lunch,weekdays
+#1 Joe's Lunch Special | 9.95 |
+#2 Joe's Lunch Special | 10.95 |
+#3 Joe's Lunch Special | 9.95 |
+#4 Joe's Lunch Special | 7.50 | Any slice of pizza with salad & drink.
+#5 Joe's Lunch Special | 6.95 | Any two slices with drink.
