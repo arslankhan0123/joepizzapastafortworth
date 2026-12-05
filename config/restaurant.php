@@ -5,7 +5,15 @@ $street = env('RESTAURANT_STREET', '8540 S Hulen St');
 $city = env('RESTAURANT_CITY', 'Fort Worth');
 $state = env('RESTAURANT_STATE', 'TX');
 $zip = env('RESTAURANT_ZIP', '76123');
-$phone = env('RESTAURANT_PHONE', '(817) 533-8945');
+$phone = env('RESTAURANT_PHONE', '123456789');
+
+// International (E.164) number for tel: links so phones dial it correctly, e.g. +18175338945.
+// A 10-digit US number gets the country code prefixed; a number that already has it is kept.
+$phoneDigits = preg_replace('/\D/', '', (string) $phone);
+if (strlen($phoneDigits) === 10) {
+    $phoneDigits = env('RESTAURANT_PHONE_COUNTRY_CODE', '1') . $phoneDigits;
+}
+$phoneE164 = '+' . $phoneDigits;
 
 return [
     'name' => $name,
@@ -20,7 +28,8 @@ return [
     'address_line2' => "{$city}, {$state} {$zip}",
     'address_full' => "{$street}, {$city}, {$state} {$zip}",
     'phone' => $phone,
-    'phone_href' => 'tel:' . preg_replace('/\D/', '', $phone),
+    'phone_e164' => $phoneE164,
+    'phone_href' => 'tel:' . $phoneE164,
     'email' => env('RESTAURANT_EMAIL'),
     'maps_url' => 'https://www.google.com/maps/dir/?api=1&destination=' . urlencode("{$street}, {$city}, {$state} {$zip}"),
 
